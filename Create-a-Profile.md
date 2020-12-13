@@ -19,24 +19,37 @@ When the user creates their profile, it will make an API call to get a random se
 
 ### Fake user data 
 This is stored in database as the following:
+'gender',
+'full_name',
+'address',
+'latitude',
+'longitude',
+'uuid',
+'inbox',
+'date_of_birth',
+'phone',
+'ssn',
+'photo_url'
 
-1. Gender : `results[0].gender`
+* Gender : `results[0].gender`
 
-2. Full name : `results[0].name.first` + `results[0].name.last`
+* Full name : `results[0].name.first` + `results[0].name.last`
 
-3. Address : `results[0].location.street` + `results[0].location.city ` + `results[0].location.state` + `results[0].location.postcode`
+* Address : `results[0].location.street` + `results[0].location.city ` + `results[0].location.state` + `results[0].location.postcode`
 
-4. GPS coordinates : `results[0].latitude` + `results[0].longitude`
+* Latitude : `results[0].latitude`
 
-5. UUID : `results[0].login.uuid`
+* Longitude : `results[0].longitude`
 
-6. Inbox : `results[0].email`
+* UUID : `results[0].login.uuid`
 
-7. Date of Birth : `results[0].dob.date`
+* Inbox : `results[0].email`
 
-8. Phone : `results[0].phone`
+* Date of Birth : `results[0].dob.date`
 
-9. SSN : `results[0].id.value`
+* Phone : `results[0].phone`
 
-10. Photo : `results[0].picture.large`
+* SSN : `results[0].id.value`
+
+* Photo : `results[0].picture.large`
 
