@@ -33,7 +33,7 @@ This is stored in database as the following:
 
 7. Date of Birth : `results[0].dob.date`
 
-8. Phone : `results[0].cell`
+8. Phone : `results[0].phone`
 
 9. SSN : `results[0].id.value`
 
